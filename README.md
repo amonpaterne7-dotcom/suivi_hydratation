@@ -1,100 +1,107 @@
 <div align="center">
 
-# 💧 Hydratation
-### Stay Hydrated, Stay Healthy
+# 💧 Goutte
 
-Une application Android conçue pour aider les utilisateurs à suivre leur consommation d'eau quotidienne et à adopter de meilleures habitudes d'hydratation.
+### Une application Android pour suivre votre hydratation quotidienne.
+
+<p align="center">
+  <em>Buvez suffisamment d'eau, restez en bonne santé.</em>
+</p>
 
 </div>
 
 ---
 
-## 📱 À propos
+## 📖 Présentation
 
-Hydrio est une application mobile développée avec **Kotlin** et **Jetpack Compose**. Elle permet aux utilisateurs de suivre facilement leur consommation d'eau grâce à une interface simple, moderne et intuitive.
+**Goutte** est une application Android développée en **Kotlin** avec **Jetpack Compose**. Elle aide les utilisateurs à atteindre leur objectif quotidien d'hydratation grâce à une interface intuitive et un suivi en temps réel.
 
-### ✨ Fonctionnalités
-
-- 💧 Enregistrer les verres d'eau consommés
-- 🎯 Définir un objectif quotidien d'hydratation
-- 📊 Suivre la progression en temps réel
-- 🔔 Recevoir des rappels pour boire de l'eau
-- 📈 Consulter l'historique de consommation
-- 🌙 Interface moderne et facile à utiliser
+L'application calcule la quantité d'eau consommée, affiche votre progression et permet d'ajouter rapidement des volumes d'eau en quelques clics.
 
 ---
 
-## 🛠️ Technologies utilisées
+## ✨ Fonctionnalités
 
-- **Kotlin**
-- **Jetpack Compose**
-- **Material Design 3**
-- **Android Studio**
-- **Gradle**
+- 💧 Suivi de la consommation d'eau
+- 🎯 Objectif quotidien personnalisable
+- 📊 Barre de progression circulaire
+- ⚡ Ajout rapide :
+  - +250 ml
+  - +500 ml
+  - +1000 ml
+- 📅 Historique de la consommation quotidienne
+- 🔄 Réinitialisation de la journée
+- 🌙 Interface moderne (Dark Mode)
 
 ---
 
-## 📋 Prérequis
+## 📱 Aperçu
 
-Avant de lancer le projet, assurez-vous d'avoir :
+<p align="center">
+<img src="docs/home.png" width="260"/>
+</p>
 
-- Android Studio (dernière version recommandée)
-- Android SDK
-- JDK 17 ou supérieur
+> Place ici une capture d'écran de ton application dans le dossier **docs**.
+
+---
+
+## 🛠 Technologies
+
+- Kotlin
+- Jetpack Compose
+- Material Design 3
+- Android Studio
+- Gradle
 
 ---
 
 ## 🚀 Installation
 
-1. Clonez le dépôt :
+### Cloner le projet
 
 ```bash
-git clone https://github.com/votre-utilisateur/hydrio.git
+git clone https://github.com/ton-utilisateur/Goutte.git
 ```
 
-2. Ouvrez le projet avec **Android Studio**.
+### Ouvrir le projet
 
-3. Laissez Android Studio télécharger les dépendances Gradle.
-
-4. Synchronisez le projet si nécessaire.
-
-5. Lancez l'application sur un émulateur ou un appareil Android.
+1. Ouvrir **Android Studio**
+2. Choisir **Open Project**
+3. Sélectionner le dossier du projet
+4. Synchroniser Gradle
+5. Exécuter l'application sur un émulateur ou un appareil Android
 
 ---
 
-## 📂 Structure du projet
+## 📂 Architecture
 
 ```
-app/
- ├── ui/
- ├── screens/
- ├── components/
- ├── data/
- ├── model/
- ├── utils/
- └── MainActivity.kt
+app
+│
+├── ui
+├── components
+├── navigation
+├── data
+├── model
+├── utils
+└── MainActivity.kt
 ```
 
 ---
 
-## 📸 Captures d'écran
+## 🎯 Objectif
 
-> Ajoutez ici les captures d'écran de votre application.
-
-| Accueil | Statistiques | Paramètres |
-|---------|--------------|------------|
-| 📱 | 📊 | ⚙️ |
+L'objectif de **Goutte** est d'encourager de bonnes habitudes d'hydratation grâce à une application simple, rapide et agréable à utiliser.
 
 ---
 
-## 🤝 Contribution
+## 👨‍💻 Auteur
 
-Les contributions sont les bienvenues.
+**Amon Anet Eliel Paterne**
 
-1. Forkez le projet
-2. Créez une nouvelle branche
-3. Effectuez vos modifications
-4. Soumettez une Pull Request
+Étudiant en Licence Réseaux & Génie Logiciel
+
+GitHub : https://github.com/TON-PROFIL
 
 ---
 
@@ -106,6 +113,6 @@ Ce projet est distribué sous la licence MIT.
 
 <div align="center">
 
-Développé avec ❤️ en Kotlin
+⭐ N'hésitez pas à laisser une étoile si ce projet vous plaît !
 
 </div>
