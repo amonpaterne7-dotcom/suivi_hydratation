@@ -95,22 +95,6 @@ L'objectif de **Goutte** est d'encourager de bonnes habitudes d'hydratation grâ
 
 ---
 
-## 👨‍💻 Auteur
-
-**Amon Anet Eliel Paterne**
-
-Étudiant en Licence Réseaux & Génie Logiciel
-
-GitHub : https://github.com/TON-PROFIL
-
----
-
-## 📄 Licence
-
-Ce projet est distribué sous la licence MIT.
-
----
-
 <div align="center">
 
 ⭐ N'hésitez pas à laisser une étoile si ce projet vous plaît !
