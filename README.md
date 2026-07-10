@@ -1,21 +1,111 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+
+# 💧 Hydratation
+### Stay Hydrated, Stay Healthy
+
+Une application Android conçue pour aider les utilisateurs à suivre leur consommation d'eau quotidienne et à adopter de meilleures habitudes d'hydratation.
+
 </div>
 
-# Run and deploy your AI Studio app
+---
 
-This contains everything you need to run your app locally.
+## 📱 À propos
 
-View your app in AI Studio: https://ai.studio/apps/241bdd32-6389-4ec6-84bc-0595ff2ae6b8
+Hydrio est une application mobile développée avec **Kotlin** et **Jetpack Compose**. Elle permet aux utilisateurs de suivre facilement leur consommation d'eau grâce à une interface simple, moderne et intuitive.
 
-## Run Locally
+### ✨ Fonctionnalités
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+- 💧 Enregistrer les verres d'eau consommés
+- 🎯 Définir un objectif quotidien d'hydratation
+- 📊 Suivre la progression en temps réel
+- 🔔 Recevoir des rappels pour boire de l'eau
+- 📈 Consulter l'historique de consommation
+- 🌙 Interface moderne et facile à utiliser
 
+---
 
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device**
+## 🛠️ Technologies utilisées
+
+- **Kotlin**
+- **Jetpack Compose**
+- **Material Design 3**
+- **Android Studio**
+- **Gradle**
+
+---
+
+## 📋 Prérequis
+
+Avant de lancer le projet, assurez-vous d'avoir :
+
+- Android Studio (dernière version recommandée)
+- Android SDK
+- JDK 17 ou supérieur
+
+---
+
+## 🚀 Installation
+
+1. Clonez le dépôt :
+
+```bash
+git clone https://github.com/votre-utilisateur/hydrio.git
+```
+
+2. Ouvrez le projet avec **Android Studio**.
+
+3. Laissez Android Studio télécharger les dépendances Gradle.
+
+4. Synchronisez le projet si nécessaire.
+
+5. Lancez l'application sur un émulateur ou un appareil Android.
+
+---
+
+## 📂 Structure du projet
+
+```
+app/
+ ├── ui/
+ ├── screens/
+ ├── components/
+ ├── data/
+ ├── model/
+ ├── utils/
+ └── MainActivity.kt
+```
+
+---
+
+## 📸 Captures d'écran
+
+> Ajoutez ici les captures d'écran de votre application.
+
+| Accueil | Statistiques | Paramètres |
+|---------|--------------|------------|
+| 📱 | 📊 | ⚙️ |
+
+---
+
+## 🤝 Contribution
+
+Les contributions sont les bienvenues.
+
+1. Forkez le projet
+2. Créez une nouvelle branche
+3. Effectuez vos modifications
+4. Soumettez une Pull Request
+
+---
+
+## 📄 Licence
+
+Ce projet est distribué sous la licence MIT.
+
+---
+
+<div align="center">
+
+Développé avec ❤️ en Kotlin
+
+</div>
