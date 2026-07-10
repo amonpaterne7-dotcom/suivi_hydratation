@@ -7,6 +7,7 @@ plugins {
   alias(libs.plugins.roborazzi)
   alias(libs.plugins.secrets)
   alias(libs.plugins.google.services)
+  alias(libs.plugins.kotlin.android)
 }
 
 android {
@@ -59,6 +60,9 @@ android {
     buildConfig = true
   }
   testOptions { unitTests { isIncludeAndroidResources = true } }
+  kotlinOptions {
+    jvmTarget = "11"
+  }
 }
 
 // Configure the Secrets Gradle Plugin to use .env and .env.example files
